@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhmmed Rayyan - Full-Stack Developer & Creative Designer</title>
+    <meta name="description" content="Professional portfolio of Muhmmed Rayyan showcasing expertise in Web Development, App Development, Game Development, and Graphic Design.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Poppins:wght@600;700;800&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-content">
+                <button class="logo">MR</button>
+                <div class="nav-links">
+                    <button onclick="scrollToSection('hero')">Home</button>
+                    <button onclick="scrollToSection('about')">About</button>
+                    <button onclick="scrollToSection('skills')">Skills</button>
+                    <button onclick="scrollToSection('portfolio')">Portfolio</button>
+                    <button onclick="scrollToSection('services')">Services</button>
+                    <button onclick="scrollToSection('contact')">Contact</button>
+                </div>
+                <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="4" x2="20" y1="12" y2="12"></line>
+                        <line x1="4" x2="20" y1="6" y2="6"></line>
+                        <line x1="4" x2="20" y1="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <button onclick="scrollToSection('hero'); toggleMobileMenu()">Home</button>
+        <button onclick="scrollToSection('about'); toggleMobileMenu()">About</button>
+        <button onclick="scrollToSection('skills'); toggleMobileMenu()">Skills</button>
+        <button onclick="scrollToSection('portfolio'); toggleMobileMenu()">Portfolio</button>
+        <button onclick="scrollToSection('services'); toggleMobileMenu()">Services</button>
+        <button onclick="scrollToSection('contact'); toggleMobileMenu()">Contact</button>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-bg"></div>
+            <div class="hero-blur">
+                <div class="blur-circle blur-1"></div>
+                <div class="blur-circle blur-2"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-grid">
+                    <div class="hero-text">
+                        <div class="hero-intro">
+                            <p class="greeting">Hello, I'm</p>
+                            <h1 class="name">Muhmmed Rayyan</h1>
+                            <h2 class="title">Full-Stack Developer & Creative Designer</h2>
+                        </div>
+                        <p class="bio">I create innovative web applications, mobile apps, games, and stunning graphics that bring ideas to life.</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-primary" onclick="scrollToSection('portfolio')">View Portfolio</button>
+                            <button class="btn btn-outline" onclick="scrollToSection('contact')">Contact Me</button>
+                        </div>
+                        <div class="contact-info">
+                            <a href="mailto:muhmmedrayyan750@gmail.com" class="contact-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                <span>muhmmedrayyan750@gmail.com</span>
+                            </a>
+                            <a href="tel:9847373120" class="contact-link">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                <span>9847373120</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-blur"></div>
+                        <div class="image-wrapper">
+                            <div class="profile-image">
+                                <img src="./WhatsApp Image 2025-10-02 at 09.43.22_9205eca2_1759463042487.jpg" alt="Muhmmed Rayyan">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="scroll-down" onclick="scrollToSection('about')">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m6 9 6 6 6-6"></path>
+                </svg>
+            </button>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <p>Passionate developer and designer turning ideas into reality</p>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>I'm a versatile developer and designer with expertise across multiple domains. From crafting responsive web applications to building intuitive mobile apps, developing immersive games, and creating stunning visual designs, I bring a comprehensive skill set to every project.</p>
+                        <p class="text-muted">My passion lies in creating interactive applications and stunning graphics that not only meet technical requirements but also deliver exceptional user experiences. I believe in the power of clean code, beautiful design, and continuous learning.</p>
+                        <div class="quote-card">
+                            <p>"I love creating interactive apps and stunning graphics that make a difference."</p>
+                        </div>
+                    </div>
+                    <div class="highlights-grid">
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="m18 16 4-4-4-4"></path>
+                                    <path d="m6 8-4 4 4 4"></path>
+                                    <path d="m14.5 4-5 16"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Full-Stack Expertise</h3>
+                                <p>Building complete solutions from front to back</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"></path>
+                                    <path d="M20 3v4"></path>
+                                    <path d="M22 5h-4"></path>
+                                    <path d="M4 17v2"></path>
+                                    <path d="M5 18H3"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Creative Vision</h3>
+                                <p>Designing experiences that captivate users</p>
+                            </div>
+                        </div>
+                        <div class="highlight-card">
+                            <div class="highlight-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path>
+                                    <path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path>
+                                    <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path>
+                                    <path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3>Innovation Driven</h3>
+                                <p>Pushing boundaries with cutting-edge technology</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Skills & Expertise</h2>
+                    <p>A comprehensive toolkit for bringing ideas to life</p>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                                <path d="M2 12h20"></path>
+                            </svg>
+                        </div>
+                        <h3>Web Development</h3>
+                        <div class="skill-badges">
+                            <span class="badge">HTML</span>
+                            <span class="badge">CSS</span>
+                            <span class="badge">JavaScript</span>
+                            <span class="badge">React</span>
+                            <span class="badge">Node.js</span>
+                            <span class="badge">TypeScript</span>
+                            <span class="badge">Express</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+                                <path d="M12 18h.01"></path>
+                            </svg>
+                        </div>
+                        <h3>App Development</h3>
+                        <div class="skill-badges">
+                            <span class="badge">Flutter</span>
+                            <span class="badge">React Native</span>
+                            <span class="badge">Android</span>
+                            <span class="badge">iOS</span>
+                            <span class="badge">Firebase</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="6" x2="10" y1="11" y2="11"></line>
+                                <line x1="8" x2="8" y1="9" y2="13"></line>
+                                <line x1="15" x2="15.01" y1="12" y2="12"></line>
+                                <line x1="18" x2="18.01" y1="10" y2="10"></line>
+                                <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"></path>
+                            </svg>
+                        </div>
+                        <h3>Game Development</h3>
+                        <div class="skill-badges">
+                            <span class="badge">Unity</span>
+                            <span class="badge">Unreal Engine</span>
+                            <span class="badge">C#</span>
+                            <span class="badge">Game Design</span>
+                            <span class="badge">3D Modeling</span>
+                        </div>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+                                <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+                                <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+                                <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Graphic Design</h3>
+                        <div class="skill-badges">
+                            <span class="badge">Photoshop</span>
+                            <span class="badge">Illustrator</span>
+                            <span class="badge">Figma</span>
+                            <span class="badge">UI/UX</span>
+                            <span class="badge">Branding</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Portfolio</h2>
+                    <p>Showcasing my best work across multiple disciplines</p>
+                </div>
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" onclick="filterProjects('all')">All Projects</button>
+                    <button class="filter-btn" onclick="filterProjects('web')">Web</button>
+                    <button class="filter-btn" onclick="filterProjects('app')">Apps</button>
+                    <button class="filter-btn" onclick="filterProjects('game')">Games</button>
+                    <button class="filter-btn" onclick="filterProjects('design')">Design</button>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="project-card" data-category="web">
+                        <div class="project-image" style="background: linear-gradient(135deg, #3b82f6, #9333ea);">
+                            <span>E-Commerce</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>E-Commerce Platform</h3>
+                            <p>Full-featured online store with payment integration and admin dashboard</p>
+                            <div class="project-tags">
+                                <span class="badge">React</span>
+                                <span class="badge">Node.js</span>
+                                <span class="badge">MongoDB</span>
+                            </div>
+                            <button class="btn btn-outline btn-full">View Project</button>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="app">
+                        <div class="project-image" style="background: linear-gradient(135deg, #22c55e, #0d9488);">
+                            <span>Fitness</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Fitness Tracker App</h3>
+                            <p>Mobile app for tracking workouts and nutrition with real-time sync</p>
+                            <div class="project-tags">
+                                <span class="badge">Flutter</span>
+                                <span class="badge">Firebase</span>
+                                <span class="badge">REST API</span>
+                            </div>
+                            <button class="btn btn-outline btn-full">View Project</button>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="game">
+                        <div class="project-image" style="background: linear-gradient(135deg, #ef4444, #ea580c);">
+                            <span>Adventure</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Adventure RPG Game</h3>
+                            <p>3D role-playing game with immersive storyline and dynamic combat</p>
+                            <div class="project-tags">
+                                <span class="badge">Unity</span>
+                                <span class="badge">C#</span>
+                                <span class="badge">Blender</span>
+                            </div>
+                            <button class="btn btn-outline btn-full">View Project</button>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="design">
+                        <div class="project-image" style="background: linear-gradient(135deg, #ec4899, #9333ea);">
+                            <span>Brand</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Brand Identity Package</h3>
+                            <p>Complete branding solution including logo, colors, and visual guidelines</p>
+                            <div class="project-tags">
+                                <span class="badge">Illustrator</span>
+                                <span class="badge">Photoshop</span>
+                                <span class="badge">Figma</span>
+                            </div>
+                            <button class="btn btn-outline btn-full">View Project</button>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="web">
+                        <div class="project-image" style="background: linear-gradient(135deg, #6366f1, #2563eb);">
+                            <span>Portfolio</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Portfolio Website</h3>
+                            <p>Responsive portfolio site with smooth animations and modern design</p>
+                            <div class="project-tags">
+                                <span class="badge">React</span>
+                                <span class="badge">Tailwind</span>
+                                <span class="badge">Framer Motion</span>
+                            </div>
+                            <button class="btn btn-outline btn-full">View Project</button>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="app">
+                        <div class="project-image" style="background: linear-gradient(135deg, #eab308, #ea580c);">
+                            <span>Food</span>
+                        </div>
+                        <div class="project-content">
+                            <h3>Food Delivery App</h3>
+                            <p>User-friendly food ordering app with live tracking and payment gateway</p>
+                            <div class="project-tags">
+                                <span class="badge">React Native</span>
+                                <span class="badge">Node.js</span>
+                                <span class="badge">PostgreSQL</span>
+                            </div>
+                            <button class="btn btn-outline btn-full">View Project</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Services</h2>
+                    <p>Comprehensive solutions tailored to your needs</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+                                <path d="M2 12h20"></path>
+                            </svg>
+                        </div>
+                        <h3>Web Development</h3>
+                        <p>Custom websites and web applications</p>
+                        <ul>
+                            <li>Responsive Design</li>
+                            <li>Admin Panels</li>
+                            <li>E-commerce Solutions</li>
+                            <li>Progressive Web Apps</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect>
+                                <path d="M12 18h.01"></path>
+                            </svg>
+                        </div>
+                        <h3>App Development</h3>
+                        <p>Native and cross-platform mobile apps</p>
+                        <ul>
+                            <li>iOS & Android</li>
+                            <li>Real-time Features</li>
+                            <li>Cloud Integration</li>
+                            <li>User Analytics</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="6" x2="10" y1="11" y2="11"></line>
+                                <line x1="8" x2="8" y1="9" y2="13"></line>
+                                <line x1="15" x2="15.01" y1="12" y2="12"></line>
+                                <line x1="18" x2="18.01" y1="10" y2="10"></line>
+                                <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59c-.006.052-.01.101-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258-.007-.05-.011-.1-.017-.151A4 4 0 0 0 17.32 5z"></path>
+                            </svg>
+                        </div>
+                        <h3>Game Development</h3>
+                        <p>Interactive games and experiences</p>
+                        <ul>
+                            <li>2D/3D Games</li>
+                            <li>Unity Projects</li>
+                            <li>Unreal Engine</li>
+                            <li>Game Mechanics</li>
+                        </ul>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"></circle>
+                                <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"></circle>
+                                <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"></circle>
+                                <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"></circle>
+                                <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"></path>
+                            </svg>
+                        </div>
+                        <h3>Graphic Design</h3>
+                        <p>Visual identity and creative assets</p>
+                        <ul>
+                            <li>Logo Design</li>
+                            <li>UI/UX Design</li>
+                            <li>Brand Identity</li>
+                            <li>Marketing Materials</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <p>Let's collaborate on your next project</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-form-wrapper">
+                        <div class="card">
+                            <form id="contactForm" class="contact-form">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" placeholder="Your name" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" placeholder="your.email@example.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="message">Message</label>
+                                    <textarea id="message" rows="6" placeholder="Tell me about your project..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="contact-info-wrapper">
+                        <div class="contact-details">
+                            <h3>Contact Information</h3>
+                            <div class="info-cards">
+                                <a href="mailto:muhmmedrayyan750@gmail.com" class="info-card">
+                                    <div class="info-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="info-label">Email</p>
+                                        <p class="info-value">muhmmedrayyan750@gmail.com</p>
+                                    </div>
+                                </a>
+                                <a href="tel:9847373120" class="info-card">
+                                    <div class="info-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <p class="info-label">Phone</p>
+                                        <p class="info-value">9847373120</p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <h3>Connect With Me</h3>
+                            <div class="social-buttons">
+                                <a href="#" class="social-btn" target="_blank" rel="noopener noreferrer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                                    </svg>
+                                </a>
+                                <a href="#" class="social-btn" target="_blank" rel="noopener noreferrer">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                        <rect width="4" height="12" x="2" y="9"></rect>
+                                        <circle cx="4" cy="4" r="2"></circle>
+                                    </svg>
+                                </a>
+                                <a href="#" class="social-btn" target="_blank" rel="noopener noreferrer">
+                                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" role="img" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M16.969 16.927a2.561 2.561 0 0 0 1.901.677 2.501 2.501 0 0 0 1.531-.475c.362-.235.636-.584.779-.99h2.585a5.091 5.091 0 0 1-1.9 2.896 5.292 5.292 0 0 1-3.091.88 5.839 5.839 0 0 1-2.284-.433 4.871 4.871 0 0 1-1.723-1.211 5.657 5.657 0 0 1-1.08-1.874 7.057 7.057 0 0 1-.383-2.393c-.005-.8.129-1.595.396-2.349a5.313 5.313 0 0 1 5.088-3.604 4.87 4.87 0 0 1 2.376.563c.661.362 1.231.87 1.668 1.485a6.2 6.2 0 0 1 .943 2.133c.194.821.263 1.666.205 2.508h-7.699c-.063.79.184 1.574.688 2.187ZM6.947 4.084a8.065 8.065 0 0 1 1.928.198 4.29 4.29 0 0 1 1.49.638c.418.303.748.711.958 1.182.241.579.357 1.203.341 1.83a3.506 3.506 0 0 1-.506 1.961 3.726 3.726 0 0 1-1.503 1.287 3.588 3.588 0 0 1 2.027 1.437c.464.747.697 1.615.67 2.494a4.593 4.593 0 0 1-.423 2.032 3.945 3.945 0 0 1-1.163 1.413 5.114 5.114 0 0 1-1.683.807 7.135 7.135 0 0 1-1.928.259H0V4.084h6.947Zm-.235 12.9c.308.004.616-.029.916-.099a2.18 2.18 0 0 0 .766-.332c.228-.158.411-.371.534-.619.142-.317.208-.663.191-1.009a2.08 2.08 0 0 0-.642-1.715 2.618 2.618 0 0 0-1.696-.505h-3.54v4.279h3.471Zm13.635-5.967a2.13 2.13 0 0 0-1.654-.619 2.336 2.336 0 0 0-1.163.259 2.474 2.474 0 0 0-.738.62 2.359 2.359 0 0 0-.396.792c-.074.239-.12.485-.137.734h4.769a3.239 3.239 0 0 0-.679-1.785l-.002-.001Zm-13.813-.648a2.254 2.254 0 0 0 1.423-.433c.399-.355.607-.88.56-1.413a1.916 1.916 0 0 0-.178-.891 1.298 1.298 0 0 0-.495-.533 1.851 1.851 0 0 0-.711-.274 3.966 3.966 0 0 0-.835-.073H3.241v3.631h3.293v-.014ZM21.62 5.122h-5.976v1.527h5.976V5.122Z"></path>
+                                    </svg>
+                                </a>
+                                <a href="#" class="social-btn" target="_blank" rel="noopener noreferrer">
+                                    <svg stroke="currentColor" fill="currentColor" stroke-width="0" role="img" viewBox="0 0 24 24" width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M12 24C5.385 24 0 18.615 0 12S5.385 0 12 0s12 5.385 12 12-5.385 12-12 12zm10.12-10.358c-.35-.11-3.17-.953-6.384-.438 1.34 3.684 1.887 6.684 1.992 7.308 2.3-1.555 3.936-4.02 4.395-6.87zm-6.115 7.808c-.153-.9-.75-4.032-2.19-7.77l-.066.02c-5.79 2.015-7.86 6.025-8.04 6.4 1.73 1.358 3.92 2.166 6.29 2.166 1.42 0 2.77-.29 4-.814zm-11.62-2.58c.232-.4 3.045-5.055 8.332-6.765.135-.045.27-.084.405-.12-.26-.585-.54-1.167-.832-1.74C7.17 11.775 2.206 11.71 1.756 11.7l-.004.312c0 2.633.998 5.037 2.634 6.855zm-2.42-8.955c.46.008 4.683.026 9.477-1.248-1.698-3.018-3.53-5.558-3.8-5.928-2.868 1.35-5.01 3.99-5.676 7.17zM9.6 2.052c.282.38 2.145 2.914 3.822 6 3.645-1.365 5.19-3.44 5.373-3.702-1.81-1.61-4.19-2.586-6.795-2.586-.825 0-1.63.1-2.4.285zm10.335 3.483c-.218.29-1.935 2.493-5.724 4.04.24.49.47.985.68 1.486.08.18.15.36.22.53 3.41-.43 6.8.26 7.14.33-.02-2.42-.88-4.64-2.31-6.38z"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="availability-card">
+                            <p class="availability-label">Available for</p>
+                            <p class="availability-text">Freelance Projects & Full-time Opportunities</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-title">Muhmmed Rayyan</h3>
+                    <p class="footer-desc">Full-Stack Developer & Creative Designer creating innovative solutions</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Services</h4>
+                    <ul class="footer-links">
+                        <li>Web Development</li>
+                        <li>App Development</li>
+                        <li>Game Development</li>
+                        <li>Graphic Design</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                            </svg>
+                            <a href="mailto:muhmmedrayyan750@gmail.com">muhmmedrayyan750@gmail.com</a>
+                        </li>
+                        <li>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <a href="tel:9847373120">9847373120</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Muhmmed Rayyan. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
